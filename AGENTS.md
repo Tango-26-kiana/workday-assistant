@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Simulated AI lives in src/lib/ai/* as pure functions; why: app is frontend-only with no external AI, and pure logic is testable.
+- Session state (email, research, chat) lives in SessionProvider (src/components/app/session.tsx) in __root; why: survives page switches but never persists.
+- App shell (sidebar, header, disclaimer) wraps <Outlet /> in __root via AppShell; nav items come from src/components/app/nav.ts.
