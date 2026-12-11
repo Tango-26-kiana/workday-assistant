@@ -1,122 +1,138 @@
-# Workday Assistant
+# AI Workplace Productivity
 
-# Build: AI Workplace Productivity
+A modern, responsive, frontend-only AI workplace productivity dashboard designed to help professionals streamline everyday tasks, generate professional emails, conduct research, and interact with an AI workplace assistant.
 
+## Project Overview
 
+AI Workplace Productivity is a SaaS-style web application that brings essential workplace productivity tools together in one dashboard.
 
-Create a modern, responsive, frontend-only SaaS web application called **AI Workplace Productivity** for professionals.
+The application features a clean, minimalist interface with a professional black, grey, and white colour palette, responsive layouts, and interactive tools.
 
+This project is frontend-only and does not require a backend, database, authentication, or user registration.
 
+## Features Implemented
 
-### Design & Layout
+### 1. Smart Email Generator
+- Generate professional email content from user instructions.
+- Multiple writing tones:
+  - Formal
+  - Friendly
+  - Persuasive
+- Generate email subjects and body content.
+- Copy generated emails to the clipboard.
 
-- Professional, minimalist dashboard with a premium SaaS appearance.
+### 2. AI Research Assistant
+- Enter research topics, questions, or article content.
+- Generate structured summaries.
+- Extract key insights.
+- Provide useful recommendations.
 
-- Use charcoal black, light grey, white and subtle muted blue accents.
+### 3. AI Workplace Chatbox
+- Interactive workplace assistant interface.
+- Submit workplace-related questions and prompts.
+- Receive relevant responses.
+- Modern chat interface with temporary session history.
 
-- Clean typography, rounded cards, subtle shadows and borders.
+### 4. Dashboard & User Interface
+- Modern SaaS dashboard layout.
+- Sidebar navigation.
+- Responsive mobile-friendly design.
+- Clean cards, typography, and subtle borders.
+- Separate input and output sections.
+- Loading indicators and helpful empty states.
 
-- Desktop sidebar navigation, top header and responsive mobile layout.
+### 5. AI Disclaimer
+Displays a disclaimer reminding users to review and verify AI-generated information before professional use.
 
-- Avoid generic AI designs and excessive gradients.
+## Technologies and Tools Used
 
+- **React** – Building the user interface.
+- **Tailwind CSS** – Styling and responsive layouts.
+- **JavaScript** – Application functionality and interactions.
+- **HTML5** – Application structure.
+- **Lovable AI** – AI-assisted application development.
+- **GitHub** – Source code management and project hosting.
 
+## Setup Instructions
 
-### Main Features
+### Prerequisites
+- Node.js installed.
+- npm installed.
+- Git installed.
+- A code editor such as Visual Studio Code.
 
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/YOUR-USERNAME/ai-workplace-productivity.git
+```
 
-**1. Smart Email Generator**
+### 2. Navigate to the Project Folder
 
-- Generate professional emails based on user instructions.
+```bash
+cd ai-workplace-productivity
+```
 
-- Tone options: Formal, Friendly and Persuasive.
+### 3. Install Dependencies
 
-- Include subject and email body.
+```bash
+npm install
+```
 
-- Allow users to copy generated emails.
+### 4. Start the Development Server
 
-
-
-**2. AI Research Assistant**
-
-- Accept topics, questions or pasted articles.
-
-- Generate detailed summaries, key insights and recommendations.
-
-- Present results in organized, readable sections.
-
-
-
-**3. AI Workplace Chatbox**
-
-- Interactive AI assistant with a modern chat interface.
-
-- Allow users to enter workplace-related prompts.
-
-- Generate relevant, intelligent, context-aware responses.
-
-- Include chat history during the current session only.
-
-
-
-### Functional Requirements
-
-- Fully working navigation between dashboard features.
-
-- Separate input and AI output sections.
-
-- Functional Generate, Clear and Copy buttons.
-
-- Loading indicators while generating responses.
-
-- Helpful empty states and error messages.
-
-- Use realistic AI-generated responses, not repetitive placeholder text.
-
-
-
-### Technical Requirements
-
-- Frontend only. No backend, database, authentication, login or registration.
-
-- No paid APIs or external AI services.
-
-- Use browser-based logic to simulate AI responses intelligently.
-
-- No persistent data storage. Keep interactions in temporary session state only.
-
-- Build using React, Tailwind CSS and reusable components.
-
-
-
-### AI Disclaimer
-
-Display a visible disclaimer: "AI-generated content may contain inaccuracies. Always review and verify important information before using it professionally."
-
-
-
-### Final Instruction
-
-Build the complete, polished application with all three functional features. Prioritize usability, professional design, responsive layouts and working interactions. Do not add unnecessary features or extra pages.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/8b057bee-4f5d-4000-9fb8-bb2d92526bbf).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
 npm run dev
 ```
+
+### 5. Open the Application
+
+Open the local development URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Project Structure
+
+```text
+ai-workplace-productivity/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── README.md
+```
+
+*Note: The project structure may vary depending on the Lovable-generated implementation.*
+
+## Important Note
+
+This application is designed as a frontend-only project. It does not use a backend, database, authentication system, or persistent data storage.
+
+AI responses are simulated using frontend logic unless an external AI service is integrated separately.
+
+## Future Improvements
+
+- Integration with a real AI API.
+- Export generated emails and research summaries.
+- Additional professional writing tools.
+- More advanced research capabilities.
+- Customizable dashboard settings.
+
+## Disclaimer
+
+AI-generated content may contain inaccuracies. Users should review and verify all generated information before using it for professional purposes.
+
+## License
+
+This project is open-source and available for educational and personal development purposes under the MIT License.
